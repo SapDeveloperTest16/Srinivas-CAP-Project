@@ -1,0 +1,32 @@
+### GET Employees
+GET http://localhost:4004/odata/v4/employee/Employees
+Content-Type: application/json
+Accept: application/json
+
+### POST Employees
+POST http://localhost:4004/odata/v4/employee/Employees
+Content-Type: application/json
+Accept: application/json
+
+{
+    "ID": 1,
+    "name": "Srinivas",
+    "age": 23,
+    "department": "Engineering",
+    "salary": 50000
+}
+
+### PATCH Employees
+PATCH http://localhost:4004/odata/v4/employee/Employees(1)
+Content-Type: application/json
+Accept: application/json
+
+{
+    "department": "Software Engineering",
+    "salary": 60000
+}
+
+### DELETE Employees
+DELETE http://localhost:4004/odata/v4/employee/Employees(1)
+Content-Type: application/json
+Accept: application/json
